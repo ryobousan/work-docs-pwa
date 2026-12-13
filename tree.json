@@ -1,0 +1,140 @@
+{
+ "generatedAt": "2026-12-13T09:10:14.220Z",
+ "children": [
+  {
+   "type": "dir",
+   "name": "01_見積",
+   "path": "01_見積",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "02_作図",
+   "path": "02_作図",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "03_施工図",
+   "path": "03_施工図",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "04_工場製作",
+   "path": "04_工場製作",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "05_検査",
+   "path": "05_検査",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "06_メッキと塗装",
+   "path": "06_メッキと塗装",
+   "children": [
+    {
+     "type": "dir",
+     "name": "0601_メッキ",
+     "path": "06_メッキと塗装/0601_メッキ",
+     "children": [
+      {
+       "type": "file",
+       "name": "めっき工程の説明.pdf",
+       "path": "06_メッキと塗装/0601_メッキ/めっき工程の説明.pdf",
+       "ext": "pdf",
+       "size": 8094
+      }
+     ]
+    },
+    {
+     "type": "dir",
+     "name": "0602_メッキと低光沢",
+     "path": "06_メッキと塗装/0602_メッキと低光沢",
+     "children": []
+    },
+    {
+     "type": "dir",
+     "name": "0603_さび止め5674",
+     "path": "06_メッキと塗装/0603_さび止め5674",
+     "children": []
+    },
+    {
+     "type": "dir",
+     "name": "0604_ショットブラスト",
+     "path": "06_メッキと塗装/0604_ショットブラスト",
+     "children": []
+    },
+    {
+     "type": "dir",
+     "name": "0605_DP塗装下地",
+     "path": "06_メッキと塗装/0605_DP塗装下地",
+     "children": []
+    }
+   ]
+  },
+  {
+   "type": "dir",
+   "name": "07_出荷",
+   "path": "07_出荷",
+   "children": [
+    {
+     "type": "dir",
+     "name": "0701_車両サイズ",
+     "path": "07_出荷/0701_車両サイズ",
+     "children": [
+      {
+       "type": "file",
+       "name": "車両サイズの目安.pdf",
+       "path": "07_出荷/0701_車両サイズ/車両サイズの目安.pdf",
+       "ext": "pdf",
+       "size": 3775
+      },
+      {
+       "type": "file",
+       "name": "車両サイズ一覧_スマホ用.html",
+       "path": "07_出荷/0701_車両サイズ/車両サイズ一覧_スマホ用.html",
+       "ext": "html",
+       "size": 1837
+      }
+     ]
+    },
+    {
+     "type": "dir",
+     "name": "0702_荷姿図",
+     "path": "07_出荷/0702_荷姿図",
+     "children": [
+      {
+       "type": "file",
+       "name": "荷姿図の例.png",
+       "path": "07_出荷/0702_荷姿図/荷姿図の例.png",
+       "ext": "png",
+       "size": 32680
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "dir",
+   "name": "08_現場施工",
+   "path": "08_現場施工",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "09_書類",
+   "path": "09_書類",
+   "children": []
+  },
+  {
+   "type": "dir",
+   "name": "10_不具合などの対応",
+   "path": "10_不具合などの対応",
+   "children": []
+  }
+ ]
+}
