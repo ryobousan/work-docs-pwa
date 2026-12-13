@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dev-dist/
+_inbox/
+# 自動生成物（ビルド時に再生成）
+public/tree.json
+public/pdfjs/
+*.log
+.ai-lock
+.vite/
+__pycache__/
+*.tsbuildinfo

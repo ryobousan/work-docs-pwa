@@ -1,0 +1,32 @@
+{
+  "name": "work-docs-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "description": "業務説明用 資料ビューアPWA",
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node scripts/gen-tree.mjs && node scripts/copy-pdfjs-assets.mjs",
+    "dev": "npm run prepare-assets && vite",
+    "prebuild": "npm run prepare-assets",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist -b gh-pages --dotfiles -m \"デプロイ\""
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "gh-pages": "6.2.0",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.2",
+    "vite": "6.0.7",
+    "vite-plugin-pwa": "0.21.1"
+  }
+}
